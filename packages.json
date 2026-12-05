@@ -43330,5 +43330,21 @@
     "license": "Apache-2.0",
     "web": "https://github.com/DelfinVT-uwu/pelagic",
     "doc": "https://delfinvt-uwu.github.io/pelagic/"
+  },
+  {
+    "name": "ngum",
+    "url": "https://github.com/cheeseonamonkey/nim-ngum",
+    "method": "git",
+    "tags": [
+      "tui",
+      "cli",
+      "gum",
+      "terminal",
+      "ui",
+      "library"
+    ],
+    "description": "Composable TUI toolkit for Nim (evolved from a Charm gum port): ANSI styling, layout, nested menus with checkboxes/typeahead, and keyboard/mouse input as library modules plus a gum-style CLI. Source: https://github.com/cheeseonamonkey/nim-ngum",
+    "license": "MIT+",
+    "web": "https://github.com/cheeseonamonkey/nim-ngum"
   }
 ]
